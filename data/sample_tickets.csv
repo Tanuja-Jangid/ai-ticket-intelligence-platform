@@ -1,0 +1,9 @@
+customer,subject,message,category
+Aarav,Payment failed,My payment failed twice and amount was deducted. Please refund urgently.,Billing
+Meera,Cannot login,I cannot login to my account after password reset. It says invalid token.,Authentication
+Kiran,App is slow,The dashboard is very slow and reports are taking long time to load.,Performance
+Sara,Need invoice,Please send the invoice copy for my latest subscription renewal.,Billing
+Dev,Data export issue,CSV export is not downloading and shows server error.,Technical Support
+Priya,Feature request,Can you add dark mode and scheduled reports in the dashboard?,Feature Request
+Rohan,Security concern,I noticed unknown login activity in my account. Please check security urgently.,Security
+Nisha,Thanks for support,The issue is resolved now. Thank you for the quick help.,General
